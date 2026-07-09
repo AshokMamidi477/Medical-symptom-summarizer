@@ -40,7 +40,7 @@ graph TD
 
 ## 📁 Folder Structure
 ```
-project-1-medical-symptom-summarizer/
+medical-symptom-summarizer/
 ├── app/
 │   ├── streamlit_app.py       # Main Streamlit UI
 │   ├── prompt_builder.py      # System prompt + few-shot construction
@@ -58,7 +58,7 @@ project-1-medical-symptom-summarizer/
 
 ```bash
 git clone <your-repo-url>
-cd project-1-medical-symptom-summarizer
+cd medical-symptom-summarizer
 python3 -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
 cp .env.example .env          # Add your GOOGLE_API_KEY
