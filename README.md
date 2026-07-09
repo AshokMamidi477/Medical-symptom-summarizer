@@ -82,8 +82,8 @@ This guide walks you through building this project from scratch. Follow each ste
 **1.1 — Create your project folder and virtual environment**
 
 ```bash
-mkdir project-01-medical-symptom-summarizer
-cd project-01-medical-symptom-summarizer
+mkdir medical-symptom-summarizer
+cd medical-symptom-summarizer
 python3 -m venv venv
 source venv/bin/activate          # Mac/Linux
 venv\Scripts\activate             # Windows
@@ -134,7 +134,7 @@ Get your **GOOGLE_API_KEY** → go to [aistudio.google.com/apikey](https://aistu
 ### Step 2: Understand the Folder Structure
 
 ```
-project-01-medical-symptom-summarizer/
+medical-symptom-summarizer/
 ├── app/
 │   ├── streamlit_app.py   ← the web UI — what the user sees and interacts with
 │   ├── prompt_builder.py  ← builds the exact text sent to Gemini (the system prompt + user message)
